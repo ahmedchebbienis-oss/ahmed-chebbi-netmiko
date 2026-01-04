@@ -23,3 +23,5 @@ def acces_netmiko():
 
 print("Hello, Git!")
 acces_netmiko()
+def dire_salut(): 
+dire_salut()
